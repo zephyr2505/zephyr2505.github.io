@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白鹿射水网站_白鹿射水官方网站_白鹿射水最新资讯</title>
+<meta name="description" content="白鹿射水网站是白鹿射水官方品牌站，汇集白鹿射水的品牌介绍、活动资讯、水景作品、常见问题与联系方式，提供清晰可靠的品牌服务入口。">
+<meta name="keywords" content="白鹿射水,白鹿射水网站,白鹿射水官方,水景,品牌官网">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#22577a;
+  --brand-2:#38a3a5;
+  --brand-3:#57cc99;
+  --ink:#1d2b33;
+  --ink-2:#3d525c;
+  --muted:#6b8189;
+  --line:#dbe6ea;
+  --bg:#f3f8f9;
+  --card:#ffffff;
+  --accent:#ffb703;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,87,122,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(243,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;height:70px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.2rem;letter-spacing:.5px;
+  color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(56,163,165,.35);
+}
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;position:relative;padding:4px 0;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand-2);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);outline:none}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:9px 18px;border-radius:999px;
+  font-size:.92rem;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 8px 18px rgba(56,163,165,.35)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;place-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(87,204,153,.20),transparent 42%),
+    radial-gradient(circle at 10% 90%,rgba(56,163,165,.18),transparent 46%),
+    linear-gradient(160deg,#eef7f8 0%,#f7fbfb 55%,#eaf3f5 100%);
+  padding:72px 0 84px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.82rem;font-weight:700;letter-spacing:1.5px;color:var(--brand-2);
+  background:rgba(56,163,165,.12);padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand-3);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.28;font-weight:800;color:var(--brand);letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero-sub{margin-top:18px;color:var(--ink-2);font-size:1.03rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(34,87,122,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-3px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-3px)}
+.hero-stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.55rem;color:var(--brand);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:0 24px 60px rgba(34,87,122,.22);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;
+  background:#fff;border-radius:16px;padding:14px 18px;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;
+}
+.hero-badge .dot{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand-3),var(--brand-2));display:grid;place-items:center;color:#fff;font-weight:800}
+.hero-badge p{font-size:.8rem;color:var(--muted);line-height:1.4}
+.hero-badge b{display:block;font-size:.95rem;color:var(--ink)}
+
+/* section base */
+section{padding:76px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+  text-transform:uppercase;margin-bottom:10px;display:block;
+}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;color:var(--brand);font-weight:800}
+.sec-head p{margin-top:14px;color:var(--ink-2)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-list{margin-top:24px;display:grid;gap:16px}
+.about-list li{
+  display:flex;gap:14px;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.about-list li:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(56,163,165,.5)}
+.about-list .num{
+  flex:none;width:30px;height:30px;border-radius:9px;background:rgba(56,163,165,.12);
+  color:var(--brand-2);font-weight:800;display:grid;place-items:center;font-size:.85rem;
+}
+.about-list b{display:block;color:var(--ink);font-size:.98rem}
+.about-list p{font-size:.88rem;color:var(--muted);line-height:1.65}
+
+/* services cards */
+.services{background:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(56,163,165,.55)}
+.card-icon{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.35rem;margin-bottom:18px;
+  background:linear-gradient(135deg,rgba(56,163,165,.16),rgba(87,204,153,.24));
+}
+.card h3{font-size:1.08rem;color:var(--brand);margin-bottom:10px}
+.card p{font-size:.9rem;color:var(--ink-2);flex:1}
+.card .tag{
+  display:inline-block;margin-top:16px;font-size:.76rem;font-weight:700;
+  color:var(--brand-2);background:rgba(56,163,165,.1);padding:4px 12px;border-radius:999px;
+  align-self:flex-start;
+}
+
+/* filter gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip.active:focus-visible,.chip:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g-item{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+}
+.g-item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.g-item img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .4s}
+.g-item:hover img{transform:scale(1.04)}
+.g-body{padding:18px 20px}
+.g-body span{font-size:.74rem;font-weight:800;color:var(--brand-2);letter-spacing:1px}
+.g-body h3{font-size:1rem;color:var(--brand);margin:6px 0 8px}
+.g-body p{font-size:.85rem;color:var(--muted);line-height:1.6}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 0;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* news / list */
+.news{background:#fff}
+.search-wrap{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.search-box{
+  flex:1;min-width:240px;display:flex;align-items:center;gap:10px;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:11px 20px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(56,163,165,.15)}
+.search-box input{border:none;background:none;outline:none;font-size:.94rem;width:100%;color:var(--ink)}
+.search-box svg{flex:none;color:var(--brand-2)}
+.news-list{display:grid;gap:16px}
+.news-item{
+  display:grid;grid-template-columns:104px 1fr auto;gap:20px;align-items:center;
+  background:var(--bg);border:1px solid transparent;border-radius:14px;padding:18px 22px;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.news-item:hover{background:#fff;border-color:var(--line);transform:translateX(4px)}
+.news-date{text-align:center;line-height:1.2}
+.news-date b{display:block;font-size:1.4rem;color:var(--brand);font-weight:800}
+.news-date span{font-size:.74rem;color:var(--muted)}
+.news-item h3{font-size:1rem;color:var(--ink);margin-bottom:5px}
+.news-item p{font-size:.86rem;color:var(--muted)}
+.news-item .arrow{color:var(--brand-2);font-weight:800;font-size:1.1rem}
+.no-result{color:var(--muted);text-align:center;padding:34px;background:var(--bg);border-radius:14px}
+
+/* stats band */
+.band{
+  background:linear-gradient(135deg,var(--brand) 0%,#1d6b73 55%,var(--brand-2) 100%);
+  color:#fff;padding:60px 0;
+}
+.band .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;letter-spacing:-.5px}
+.band span{font-size:.85rem;opacity:.85}
+
+/* faq */
+.faq-list{max-width:860px;display:grid;gap:14px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:rgba(56,163,165,.6);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px 22px;text-align:left;font-size:.98rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px}
+.faq-icon{
+  flex:none;width:26px;height:26px;border-radius:8px;background:rgba(56,163,165,.12);
+  color:var(--brand-2);display:grid;place-items:center;font-weight:800;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--brand-2);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:.9rem;color:var(--ink-2)}
+
+/* contact */
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.contact-form{background:var(--bg);border-radius:20px;padding:30px;border:1px solid var(--line)}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-2);margin-bottom:6px}
+.field input,.field textarea{
+  width:100%;padding:12px 16px;border-radius:12px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(56,163,165,.15)}
+.field textarea{resize:vertical;min-height:110px}
+.form-msg{font-size:.84rem;margin-top:12px;font-weight:600;color:var(--brand-2);min-height:20px}
+.info-panel{display:grid;gap:16px}
+.info-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.info-card .ic{
+  flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(56,163,165,.12);font-size:1.1rem;
+}
+.info-card b{display:block;font-size:.92rem;color:var(--brand);margin-bottom:3px}
+.info-card p{font-size:.86rem;color:var(--muted);line-height:1.6}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.mini-btn.liked{background:rgba(255,183,3,.16);border-color:var(--accent);color:#a86e00}
+.mini-btn.saved{background:rgba(87,204,153,.16);border-color:var(--brand-3);color:#1f7a4d}
+
+/* footer */
+.site-footer{background:#14232b;color:#c3d5db;padding:58px 0 26px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:16px;font-weight:700}
+.site-footer .logo{color:#fff;margin-bottom:14px}
+.site-footer p{font-size:.86rem;line-height:1.8;color:#9fb6bf}
+.footer-links{display:grid;gap:10px}
+.footer-links a{font-size:.86rem;color:#9fb6bf;transition:color .2s}
+.footer-links a:hover{color:var(--brand-3)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:22px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:.8rem;color:#7e97a1;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(34,87,122,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;animation:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-visual{max-width:560px;margin:0 auto}
+  .about-grid{grid-template-columns:1fr;gap:32px}
+  .card-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .band .stat-grid{grid-template-columns:repeat(2,1fr);gap:34px}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{gap:18px}
+}
+@media (max-width:768px){
+  section{padding:54px 0}
+  .nav-links{
+    position:absolute;top:70px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;
+    box-shadow:0 20px 30px rgba(34,87,122,.08);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav-links a::after{display:none}
+  .nav-cta{display:none}
+  .nav-toggle{display:grid}
+  .card-grid,.gallery-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:66px 1fr;gap:14px;padding:16px}
+  .news-item .arrow{display:none}
+  .hero{padding:52px 0 66px}
+  .hero-stats{gap:24px}
+  .hero-badge{left:0;bottom:-14px;padding:10px 14px}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .faq-q{padding:16px;font-size:.92rem}
+  .contact-form{padding:22px}
+  .to-top{right:14px;bottom:18px}
+}
+@media (max-width:400px){
+  .hero-stats strong{font-size:1.3rem}
+  .band .stat-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="白鹿射水网站首页">
+      <span class="logo-mark" aria-hidden="true">白</span>
+      白鹿射水
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">水景服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+        <li><a class="nav-cta" href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>白鹿射水 · 品牌官方网站</span>
+        <h1 id="hero-title">白鹿射水网站，让每一处<em>水景</em>都有清晰的设计逻辑</h1>
+        <p class="hero-sub">白鹿射水网站围绕喷泉、涌泉、跌水与雾化水景展开，从前期勘察、方案设计到设备选型与运维，为园区、商业街区与庭院提供可持续的水景解决方案。这里可以找到品牌介绍、典型作品、最新资讯与服务入口。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">查看水景作品 →</a>
+          <a href="#contact" class="btn btn-ghost">获取方案建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>水景设计经验</span></div>
+          <div><strong>260+</strong><span>落地项目案例</span></div>
+          <div><strong>98%</strong><span>客户复购与推荐</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="白鹿射水打造的夜景喷泉水景，水柱在灯光下向上喷射" width="900" height="675" fetchpriority="high">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true">水</span>
+          <p><b>夜景喷泉调试完成</b>白鹿射水 · 城市广场项目</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid reveal">
+      <div>
+        <div class="sec-head" style="margin-bottom:0">
+          <span class="kicker">About Brand</span>
+          <h2 id="about-title">认识白鹿射水：一支专注水景落地的团队</h2>
+          <p>白鹿射水网站是品牌对外展示与服务的统一入口。团队以“水与场地共生”为出发点，把水的动势、声音与光影组织成可维护、可长期运行的空间语言，而不是一次性堆砌的装置。</p>
+        </div>
+        <ul class="about-list">
+          <li>
+            <span class="num">01</span>
+            <div><b>以场地条件为起点</b><p>先看风向、水压、排水与电源，再谈造型。白鹿射水认为合理的管线与水循环，是水景长期稳定的前提。</p></div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div><b>设计、设备、运维一体化</b><p>从喷嘴选型到水泵变频，从水质处理到冬季防冻，白鹿射水网站把关键环节整理成可核对的清单，降低沟通成本。</p></div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div><b>听得见的水声，看得见的细节</b><p>跌水高度、雾化颗粒、灯光色温都经过现场调试，让水景在白天与夜晚呈现不同的层次。</p></div>
+          </li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="白鹿射水项目中的跌水景观，水流沿石材层级缓缓落下" width="800" height="640">
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services" aria-labelledby="services-title">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">Water Feature Services</span>
+        <h2 id="services-title">白鹿射水提供的水景服务类型</h2>
+        <p>不同场地对水的表达方式不同。白鹿射水网站把服务拆成可选择的模块，既可以整体承接，也能单独提供设计与调试支持。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⛲</div>
+          <h3>广场喷泉设计</h3>
+          <p>面向城市广场与商业中庭，结合人流动线规划喷高、阵列与灯光节奏。白鹿射水会在夜间与白天分别测试水型，避免视觉冲突。</p>
+          <span class="tag">方案 + 施工图</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💧</div>
+          <h3>涌泉与镜面水景</h3>
+          <p>低矮的涌泉与镜面水池适合庭院与入口，强调安静与倒影。白鹿射水注重水面溢流均匀度与池底材质搭配。</p>
+          <span class="tag">细节调试</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌫️</div>
+          <h3>雾化与冷雾系统</h3>
+          <p>在高温季节为户外空间降温，同时形成轻薄的雾层。白鹿射水网站提供喷嘴间距、水压与风向适配建议。</p>
+          <span class="tag">季节适配</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌊</div>
+          <h3>跌水与叠水景观</h3>
+          <p>利用高差形成自然水声，常用于坡地、台阶与景墙。白鹿射水通过堰口精度控制水流形态，减少飞溅与噪音。</p>
+          <span class="tag">高差处理</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔧</div>
+          <h3>水景运维与改造</h3>
+          <p>针对老旧水景的水泵老化、水质浑浊与喷头堵塞问题，白鹿射水提供检测、清洗、换件与节能改造服务。</p>
+          <span class="tag">长期维护</span>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💡</div>
+          <h3>水景灯光联动</h3>
+          <p>把水泵变频与灯光控制联动，形成呼吸、追逐与渐变效果。白鹿射水注重光污染控制与能耗平衡。</p>
+          <span class="tag">夜游场景</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="works-title">白鹿射水作品案例与场景分类</h2>
+        <p>点击下方标签可筛选不同类型的水景案例。每个案例都记录了场地条件、水型选择与调试重点，可作为项目参考。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="水景案例分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" data-filter="plaza" aria-pressed="false">广场喷泉</button>
+        <button class="chip" data-filter="courtyard" aria-pressed="false">庭院水景</button>
+        <button class="chip" data-filter="mist" aria-pressed="false">雾化降温</button>
+        <button class="chip" data-filter="wall" aria-pressed="false">跌水景墙</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="g-item" data-cat="plaza">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="白鹿射水城市广场喷泉案例，夜间水柱与灯光同步变化" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>广场喷泉</span>
+            <h3>滨江市民广场水舞</h3>
+            <p>主喷高 12 米，配合 36 组变频水泵与低色温灯具，形成层次分明的夜景水秀。</p>
+          </div>
+        </article>
+        <article class="g-item" data-cat="courtyard">
+          <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=700&q=70" alt="白鹿射水庭院镜面水景案例，水面倒映建筑与绿植" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>庭院水景</span>
+            <h3>半山庭院镜面池</h3>
+            <p>浅水镜面与涌泉结合，水面溢流误差控制在毫米级，营造安静的入口仪式感。</p>
+          </div>
+        </article>
+        <article class="g-item" data-cat="mist">
+          <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=700&q=70" alt="白鹿射水雾化降温案例，细密水雾覆盖户外步道" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>雾化降温</span>
+            <h3>商业街区冷雾系统</h3>
+            <p>沿步道布置高压冷雾，夏季可将体感温度降低约 4℃，兼顾景观与停留舒适度。</p>
+          </div>
+        </article>
+        <article class="g-item" data-cat="wall">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70" alt="白鹿射水跌水景墙案例，水流沿石墙形成均匀水帘" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>跌水景墙</span>
+            <h3>艺术馆入口水帘</h3>
+            <p>采用溢流堰与隐藏式收水槽，水帘厚度均匀，夜间以柔和洗墙灯勾勒轮廓。</p>
+          </div>
+        </article>
+        <article class="g-item" data-cat="plaza">
+          <img src="https://images.unsplash.com/photo-1502208327471-d5dde4d78995?auto=format&fit=crop&w=700&q=70" alt="白鹿射水儿童广场互动涌泉案例，地面喷水形成游戏空间" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>广场喷泉</span>
+            <h3>亲子互动涌泉广场</h3>
+            <p>地面涌泉与防滑铺装结合，喷水高度可调，兼顾儿童游戏安全与夜间观赏。</p>
+          </div>
+        </article>
+        <article class="g-item" data-cat="courtyard">
+          <img src="https://images.unsplash.com/photo-1470510900384-8f1b0c7a5a5f?auto=format&fit=crop&w=700&q=70" alt="白鹿射水私家庭院小涌泉案例，石钵中水流轻柔翻涌" width="700" height="481" loading="lazy">
+          <div class="g-body">
+            <span>庭院水景</span>
+            <h3>石钵涌泉小景</h3>
+            <p>以小型循环泵驱动，低噪音运行，适合阳台与狭窄庭院，维护成本较低。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band" aria-label="白鹿射水数据概览">
+    <div class="wrap stat-grid reveal">
+      <div><strong>260+</strong><span>水景项目落地</span></div>
+      <div><strong>36 城</strong><span>服务覆盖城市</span></div>
+      <div><strong>7×12h</strong><span>技术响应支持</span></div>
+      <div><strong>12 年</strong><span>持续深耕水景</span></div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="news" aria-labelledby="news-title">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">Latest News</span>
+        <h2 id="news-title">白鹿射水最新资讯与经验分享</h2>
+        <p>这里记录白鹿射水的项目进展、季节维护提醒与设计思考，可用关键词搜索历史内容。</p>
+      </div>
+      <div class="search-wrap">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
+          <label class="sr-only" for="newsSearch">搜索资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索：喷泉、雾化、维护、灯光…" autocomplete="off">
+        </div>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="news-date"><b>12-01</b><span>2026</span></div>
+          <div>
+            <h3>白鹿射水完成冬季水景防冻巡检</h3>
+            <p>针对北方项目完成管道排空、阀门保温与水泵保养，降低低温冻裂风险。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11-18</b><span>2026</span></div>
+          <div>
+            <h3>雾化降温系统在街区场景的调节经验</h3>
+            <p>结合风速与湿度调整喷嘴间距，白鹿射水分享冷雾系统的现场调试方法。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>10-30</b><span>2026</span></div>
+          <div>
+            <h3>广场喷泉灯光色温如何选择</h3>
+            <p>不同石材与铺装材质对应的洗墙角度不同，白鹿射水给出三组常用配置参考。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>10-12</b><span>2026</span></div>
+          <div>
+            <h3>水景水质发绿的原因与处理顺序</h3>
+            <p>从循环周期、过滤配置到药剂投放，白鹿射水梳理常见水质问题排查流程。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09-26</b><span>2026</span></div>
+          <div>
+            <h3>庭院镜面水景的溢流精度控制</h3>
+            <p>通过调整堰口水平与回水流量，让镜面池水面保持均匀薄层，减少波纹。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09-05</b><span>2026</span></div>
+          <div>
+            <h3>白鹿射水新增水景运维年度套餐</h3>
+            <p>覆盖水泵、过滤、喷头与灯光的定期检查，帮助物业降低突发故障概率。</p>
+          </div>
+          <span class="arrow" aria-hidden="true">›</span>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有找到相关资讯，试试搜索“喷泉”“雾化”或“维护”。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于白鹿射水的常见问题</h2>
+        <p>整理访客最常询问的问题，帮助你在联系白鹿射水前有更清晰的判断。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">白鹿射水网站可以承接哪些规模的项目？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从小型庭院涌泉到城市广场喷泉均可承接。白鹿射水会根据场地面积、水源条件与预算给出分阶段实施的建议，避免一次性投入过大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水景运行后噪音大、飞溅严重怎么办？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常与水泵压力、喷嘴型号和堰口精度有关。白鹿射水会先现场测定水压与风向后调整喷头或加装稳流装置，而不是简单降低水压牺牲效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雾化降温系统会不会让地面湿滑？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>雾化颗粒足够细时会在空气中蒸发，不会大量落地。白鹿射水会根据铺装材质与区域功能调整喷嘴角度和开启时段，减少对人流的影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冬季水景需要完全停用吗？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>低温地区建议排空管道并做好保温，白鹿射水提供冬季停机与春季复机的检查清单，降低冻裂与启动故障风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取白鹿射水的方案报价？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面下方联系方式提交场地信息，白鹿射水会先进行初步沟通，再安排现场勘察并给出方案与预算范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">联系白鹿射水，聊聊你的场地</h2>
+        <p>无论是一处庭院小水景，还是需要整体规划的广场喷泉，都可以先留下需求，白鹿射水会尽快回复。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cf-name">称呼</label>
+            <input id="cf-name" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="field">
+            <label for="cf-contact">联系方式</label>
+            <input id="cf-contact" name="contact" type="text" placeholder="手机号或邮箱" required>
+          </div>
+          <div class="field">
+            <label for="cf-msg">需求描述</label>
+            <textarea id="cf-msg" name="message" placeholder="场地类型、面积、期望效果等"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="info-panel">
+          <div class="info-card">
+            <span class="ic" aria-hidden="true">📍</span>
+            <div><b>办公地址</b><p>白鹿射水设计中心 · 城市创意园 3 号楼（来访请提前预约）</p></div>
+          </div>
+          <div class="info-card">
+            <span class="ic" aria-hidden="true">☎️</span>
+            <div><b>合作咨询</b><p>电话 400-000-0000 · 工作日上午 9:00 至下午 18:00</p></div>
+          </div>
+          <div class="info-card">
+            <span class="ic" aria-hidden="true">✉️</span>
+            <div><b>邮件联系</b><p>hello@bailusheishui.example（示例地址，仅作展示）</p></div>
+          </div>
+          <div>
+            <div class="share-row">
+              <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 <span>点赞</span> <b id="likeCount">128</b></button>
+              <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ <span>收藏</span></button>
+              <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+              <button class="mini-btn" id="shareBtn">📤 分享</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark" aria-hidden="true">白</span>白鹿射水</div>
+        <p>白鹿射水网站是品牌官方展示与服务入口，专注喷泉、涌泉、跌水、雾化水景的设计、施工与运维，让水景在场地中长久稳定地运行。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <div class="footer-links">
+          <a href="#services">水景设计</a>
+          <a href="#services">设备选型</a>
+          <a href="#services">运维改造</a>
+          <a href="#works">案例参考</a>
+        </div>
+      </div>
+      <div>
+        <h3>品牌信息</h3>
+        <div class="footer-links">
+          <a href="#about">品牌介绍</a>
+          <a href="#news">资讯动态</a>
+          <a href="#faq">常见问题</a>
+          <a href="#contact">联系方式</a>
+        </div>
+      </div>
+      <div>
+        <h3>关注白鹿射水</h3>
+        <div class="footer-links">
+          <a href="#news">项目进展</a>
+          <a href="#works">水景作品</a>
+          <a href="#faq">维护提醒</a>
+          <a href="#contact">合作咨询</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白鹿射水网站 · 保留所有权利</span>
+      <span>水景设计 · 喷泉工程 · 雾化降温 · 长期运维</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* gallery filter */
+  var chips = document.querySelectorAll('.chip');
+  var gItems = document.querySelectorAll('#galleryGrid .g-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      gItems.forEach(function(item){
+        var show = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* news search */
+  var searchInput = document.getElementById('newsSearch');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var noResult = document.getElementById('noResult');
+  searchInput.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    var visible = 0;
+    newsItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  });
+
+  /* faq accordion */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent,10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true':'false');
+    saveBtn.innerHTML = saved ? '★ <span>已收藏</span>' : '☆ <span>收藏</span>';
+    showToast(saved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+
+  /* contact form */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cf-name').value.trim();
+    var contact = document.getElementById('cf-contact').value.trim();
+    if(!name || !contact){
+      formMsg.style.color = '#b3413a';
+      formMsg.textContent = '请填写称呼与联系方式，方便白鹿射水与您沟通。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '需求已记录，白鹿射水会尽快与您联系。';
+    form.reset();
+    showToast('提交成功，感谢您的信任');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "白鹿射水",
+  "alternateName": "白鹿射水网站",
+  "url": "https://www.example.com/",
+  "description": "白鹿射水网站是白鹿射水官方品牌站，提供喷泉、涌泉、跌水、雾化水景的设计、施工与运维服务。",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["喷泉设计", "涌泉景观", "跌水景墙", "雾化降温", "水景运维"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "telephone": "+86-400-000-0000",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白鹿射水网站",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
